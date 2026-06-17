@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AM-X Stopwatch</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+      <div class="logo">
+        <div class="logo-circle">
+          <i class="fa-solid fa-stopwatch"></i>
+        </div>
+
+        <div>
+          <h1>AM-X</h1>
+          <p>PRECISION TIMING SYSTEM</p>
+        </div>
+      </div>
+
+      <div class="top-actions">
+
+        <div class="digital-clock" id="clock">
+          00:00:00
+        </div>
+
+        <button class="toggle-btn" id="themeBtn">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- MAIN GRID -->
+    <div class="main-grid">
+
+      <!-- LEFT -->
+      <div class="left-panel glass">
+
+        <div class="timer-circle">
+
+          <div class="time-box">
+
+            <div class="label">ELAPSED</div>
+
+            <div class="time" id="display">
+              00:00:00
+            </div>
+
+            <div class="milliseconds" id="ms">
+              .000
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- PROGRESS -->
+        <div class="progress-wrapper">
+          <div class="progress" id="progress"></div>
+        </div>
+
+        <!-- STATS -->
+        <div class="stats">
+
+          <div class="stat-card">
+            <h2 id="lapsCount">0</h2>
+            <p>LAPS</p>
+          </div>
+
+          <div class="stat-card">
+            <h2 id="bestLap">--</h2>
+            <p>BEST</p>
+          </div>
+
+          <div class="stat-card">
+            <h2 id="worstLap">--</h2>
+            <p>WORST</p>
+          </div>
+
+          <div class="stat-card">
+            <h2 id="avgLap">--</h2>
+            <p>AVG</p>
+          </div>
+
+        </div>
+
+        <!-- CONTROLS -->
+        <div class="controls">
+
+          <button class="control-btn start" id="startBtn">
+            <i class="fa-solid fa-play"></i> START
+          </button>
+
+          <button class="control-btn lap" id="lapBtn">
+            <i class="fa-solid fa-flag"></i> LAP
+          </button>
+
+          <button class="control-btn reset" id="resetBtn">
+            <i class="fa-solid fa-rotate-left"></i> RESET
+          </button>
+
+        </div>
+
+        <button class="export-btn" id="exportBtn">
+          <i class="fa-solid fa-download"></i>
+          EXPORT SESSION DATA
+        </button>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="right-panel glass">
+
+        <div class="panel-title">
+          <h2>LAP LOG</h2>
+          <div class="lap-count" id="lapBadge">0 LAPS</div>
+        </div>
+
+        <div class="lap-list" id="lapList">
+
+          <div class="empty" id="emptyState">
+            NO LAPS <br>
+            RECORDED YET
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
